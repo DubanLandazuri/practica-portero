@@ -1,0 +1,47 @@
+/*estilo para la pagina web*/
+body {
+    /*estilo de la letra*/
+    font-family: Arial, sans-serif;
+    /*define el espacio exterior que rodea a un elemento, empujando a otros elementos adyacentes y separandolos de sus bordes*/
+    margin: 0;
+    /*define el espacio o relleno interno entre el contenido de un elemento (como texto o una imagen) y su borde*/
+    padding: 0;
+    /*estilo del fondo*/
+    background-color: #FFFAF2;
+}
+
+.informacion{
+    /* define el color de fondo */
+    background-color: #35682d;
+    /* define el espacio interno */
+    padding: 20px;
+    /* define el radio de los bordes */
+    border-radius: 10px;
+    /* define la alineacion del texto */
+    text-align: center;
+    /* define el ancho */
+    width: 50%;
+    /* define el margen exterior */
+    margin: 100px auto;
+    /*color de la letra*/
+    color: #000000;
+    
+}
+
+.nombre-titulo{
+    font-size: 36px;
+    color: #000000;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.lista-habilidades{
+    /*esto es pra centar el texto de la lista en el div*/
+    text-align: center;
+    /*esto es la quietarle el punto a las lista con ul*/
+    list-style:    none;
+    /*solor de la letra*/
+    color: #000000;
+    /*es para el grosor de la le*/
+    font-weight: bold;
+}
